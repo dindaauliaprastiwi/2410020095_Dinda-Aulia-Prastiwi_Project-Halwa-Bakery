@@ -1,0 +1,6 @@
+PHP Warning:  require(/mnt/data/halwa_latest/Halwa_Bakery_Laravel/vendor/autoload.php): Failed to open stream: No such file or directory in /mnt/data/halwa_latest/Halwa_Bakery_Laravel/artisan on line 6
+PHP Fatal error:  Uncaught Error: Failed opening required '/mnt/data/halwa_latest/Halwa_Bakery_Laravel/vendor/autoload.php' (include_path='.:/usr/share/php') in /mnt/data/halwa_latest/Halwa_Bakery_Laravel/artisan:6
+Stack trace:
+#0 {main}
+  thrown in /mnt/data/halwa_latest/Halwa_Bakery_Laravel/artisan on line 6
+EXIT_CODE:255
